@@ -1,51 +1,51 @@
 domain,name,kind,tier,submitUrl,urlKind,needsLogin,hasCaptcha,rel,isDofollow,indexable,verifiedVia,lastVerified
-aibeat.dev,aibeat.dev,directory,direct,https://www.aibeat.dev/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-13
-aiindigo.com,aiindigo.com,directory,direct,https://aiindigo.com/submit,direct_submit,False,False,dofollow,True,True,http,2026-11-19
+aibeat.dev,aibeat.dev,directory,direct,https://www.aibeat.dev/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-20
 aimyflow.com,Aimyflow.com,directory,direct,https://aimyflow.com/en/submit,direct_submit,False,False,dofollow,True,True,http,2026-11-20
-develif.com,DevElif,directory,direct,https://develif.com/add,direct_submit,False,False,dofollow,True,True,http,2026-12-11
-founderhood.app,founderhood.app,directory,direct,https://founderhood.app/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-06
+develif.com,DevElif,directory,direct,https://develif.com/add,direct_submit,False,False,dofollow,True,True,http,2026-12-17
+directory.websdocs.com,directory.websdocs.com,directory,direct,https://directory.websdocs.com/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-17
+founderdeck.xyz,founderdeck.xyz,directory,direct,https://founderdeck.xyz/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-20
+founderhood.app,founderhood.app,directory,human,https://founderhood.app/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-14
+indieraiders.com,indieraiders.com,directory,direct,https://indieraiders.com/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-19
 llmscentral.com,llmscentral.com,directory,direct,https://llmscentral.com/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-07
-makeroo.app,makeroo.app,directory,direct,https://makeroo.app/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-08
+saaskr.com,saaskr.com,directory,direct,https://saaskr.com/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-16
 seodatapulse.com,SEODataPulse,directory,direct,https://seodatapulse.com/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-09
 smartbiztools.io,SmartBizTools,directory,direct,https://smartbiztools.io/submit-tool/,direct_submit,False,False,dofollow,True,True,http,2026-12-11
-technicalqa.com,technicalqa.com,directory,direct,https://technicalqa.com/qualitysignals/submit-app,direct_submit,False,False,dofollow,True,True,browser,2026-12-08
 thefreetoolsdirectory.com,The Free Tools Directory,directory,direct,https://thefreetoolsdirectory.com/submit,direct_submit,False,False,dofollow,True,True,http,2026-11-20
-get-seen.live,get-seen.live,launch,direct,https://get-seen.live/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-13
-junkstartups.com,junkstartups.com,launch,direct,https://junkstartups.com/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-09
-maarket.ai,maarket.ai,directory,direct,https://maarket.ai/submit,direct_submit,True,False,dofollow,True,True,http,2026-12-09
-thehackstack.com,The Hack Stack,directory,login,https://thehackstack.com/add-product,direct_submit,True,False,dofollow,True,True,http,2026-12-10
-viesearch.com,viesearch.com,directory,direct,https://viesearch.com/submit,direct_submit,True,False,dofollow,True,True,http,2026-12-13
-pricetrack.dev,pricetrack.dev,directory,human,https://pricetrack.dev/submit,direct_submit,False,True,dofollow,True,True,http,2026-12-08
-toplistly.com,toplistly.com,launch,human,https://toplistly.com/submit,direct_submit,False,True,dofollow,True,True,http,2026-12-13
-openupvote.com,openupvote.com,directory,direct,https://openupvote.com/auth/login,login_gate,True,False,dofollow,True,True,http,2026-12-05
-aat.ee,aat.ee,directory,direct,https://aat.ee/projects/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-05
-aiwebdir.com,aiwebdir.com,directory,direct,https://aiwebdir.com/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-07
-b3directory.com,b3directory.com,directory,direct,https://b3directory.com/home/submit-site/,direct_submit,False,False,nofollow,False,True,http,2026-12-12
-brofindai.com,brofindai.com,directory,direct,https://brofindai.com/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-08
-launchpad.ms,launchpad.ms,directory,direct,https://launchpad.ms/projects/submit,direct_submit,False,False,nofollow,False,True,http,2026-11-20
-launchsignal.ai,launchsignal.ai,directory,direct,https://launchsignal.ai/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-07
-meweblink.com,MeWebLink — free website directory,directory,direct,https://meweblink.com/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-11
-openlaunch.ai,openlaunch.ai,directory,direct,https://openlaunch.ai/projects/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-05
-postlaunchkit.com,postlaunchkit.com,directory,direct,https://postlaunchkit.com/directory/submit/,direct_submit,False,False,nofollow,False,True,http,2026-12-12
-promoteindex.com,promoteindex.com,directory,direct,https://promoteindex.com/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-13
-purshology.com,purshology.com,directory,direct,https://www.purshology.com/submit-your-tool/,direct_submit,False,False,nofollow,False,True,http,2026-11-25
+vaultrai.com,vaultrai.com,directory,direct,https://vaultrai.com/submit-tool/,direct_submit,False,False,dofollow,True,True,http,2026-12-17
+whatbuyersask.com,whatbuyersask.com,directory,direct,https://whatbuyersask.com/directory/list-product,direct_submit,False,False,dofollow,True,True,http,2026-12-17
+get-seen.live,get-seen.live,launch,direct,https://get-seen.live/submit,direct_submit,False,False,dofollow,True,True,http,2026-12-19
+aiatlasdictionary.com,aiatlasdictionary.com,directory,login,https://aiatlasdictionary.com/submit-tool,direct_submit,True,False,dofollow,True,True,http,2026-12-14
+claudeai.directory,Claude AI Directory,directory,login,https://www.claudeai.directory/launches/submit,direct_submit,True,False,dofollow,True,True,http,2026-12-19
+saaslist.io,saaslist.io,directory,login,https://www.saaslist.io/products/new,direct_submit,True,False,dofollow,True,True,http,2026-12-19
+technicalqa.com,technicalqa.com,directory,login,https://technicalqa.com/qualitysignals/submit-app,direct_submit,True,False,dofollow,True,True,browser,2026-12-08
+agman.app,agman.app,launch,login,https://www.agman.app/submit,direct_submit,True,False,dofollow,True,True,http,2026-12-17
+launchfree.io,launchfree.io,launch,direct,https://launchfree.io/submit.html,direct_submit,False,True,dofollow,True,True,http,2026-12-18
+beegdirectory.com,beegdirectory.com,directory,human,https://beegdirectory.com/submit.php,direct_submit,True,True,dofollow,True,True,http,2026-12-20
+maarket.ai,maarket.ai,directory,login,https://maarket.ai/submit,direct_submit,True,True,dofollow,True,True,http,2026-12-18
+makeroo.app,makeroo.app,directory,login,https://makeroo.app/submit,direct_submit,True,True,dofollow,True,True,http,2026-12-18
+pricetrack.dev,pricetrack.dev,directory,human,https://pricetrack.dev/submit,direct_submit,True,True,dofollow,True,True,http,2026-12-08
+junkstartups.com,junkstartups.com,launch,login,https://junkstartups.com/submit,direct_submit,True,True,dofollow,True,True,http,2026-12-21
+toplistly.com,toplistly.com,launch,login,https://toplistly.com/submit,direct_submit,True,True,dofollow,True,True,http,2026-12-13
+openupvote.com,openupvote.com,launch,login,https://openupvote.com/auth/login,login_gate,True,True,dofollow,True,True,http,2026-12-18
+openreviewplatform.com,openreviewplatform.com,directory,direct,https://openreviewplatform.com/,homepage,False,False,dofollow,True,True,http,2026-12-20
+toolgrep.com,toolgrep.com,directory,direct,https://toolgrep.com/,homepage,False,False,dofollow,True,True,http,2026-12-16
+viberank.dev,Viberank,directory,login,https://viberank.dev/,homepage,True,False,dofollow,True,True,http,2026-12-20
+ai-maas.com,ai-maas.com,directory,direct,https://www.ai-maas.com/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-17
+ainavdir.com,ainavdir.com,directory,direct,https://www.ainavdir.com/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-14
+aiwebdir.com,aiwebdir.com,directory,direct,https://aiwebdir.com/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-14
+b3directory.com,b3directory.com,directory,direct,https://b3directory.com/home/submit-site/,direct_submit,False,False,nofollow,False,True,http,2026-12-18
+digitaldany.com,digitaldany.com,directory,human,https://digitaldany.com/saas/submit/,direct_submit,False,False,nofollow,False,True,http,2026-12-17
+directory.here,directory.here,directory,direct,https://directory.here/submit/,direct_submit,False,False,nofollow,False,True,http,2026-12-20
+indieindex.xyz,indieindex.xyz,directory,direct,https://indieindex.xyz/submit/,direct_submit,False,False,nofollow,False,True,http,2026-12-14
+launchsignal.ai,launchsignal.ai,directory,direct,https://launchsignal.ai/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-15
+meweblink.com,MeWebLink — free website directory,directory,direct,https://meweblink.com/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-20
+postlaunchkit.com,postlaunchkit.com,directory,direct,https://postlaunchkit.com/directory/submit/,direct_submit,False,False,nofollow,False,True,http,2026-12-19
+promoteindex.com,promoteindex.com,directory,direct,https://promoteindex.com/submit,direct_submit,False,False,nofollow,False,True,http,2026-12-16
+saashub.com,SaaSHub,directory,human,https://www.saashub.com/services/submit,direct_submit,False,False,dofollow+nofollow,False,True,http,2026-12-20
 saassoftware.org,saassoftware.org,directory,direct,https://saassoftware.org/submit/,direct_submit,False,False,nofollow,False,True,http,2026-12-02
-sota.cc,sota.cc,directory,direct,https://sota.cc/submit/,direct_submit,False,False,nofollow,False,True,http,2026-12-11
-justhunt.co,JustHunt,launch,direct,https://justhunt.co/submit,direct_submit,False,False,nofollow,False,True,browser,2026-12-08
-harpd.com,harpd.com,launch,direct,https://harpd.com/rank/manage/,direct_submit,True,False,nofollow,False,True,http,2026-12-03
-saashub.com,SaaSHub,directory,human,https://www.saashub.com/services/submit,direct_submit,False,True,dofollow+nofollow,False,True,http,2026-12-05
-vibecodepicks.com,VibeCodePicks,directory,human,https://vibecodepicks.com/submit-ai-tool-free,direct_submit,False,True,nofollow,False,True,http,2026-12-06
-launch.ignlab.net,Ignlab Launch,launch,human,https://launch.ignlab.net/submit.html,direct_submit,False,True,nofollow,False,True,http,2026-12-11
-launching.best,launching.best,launch,human,https://launching.best/launch,direct_submit,False,True,nofollow,False,True,http,2026-12-09
-shareyourstartup.com,Share Your Startup,launch,human,https://shareyourstartup.com/submit.html,direct_submit,False,True,nofollow,False,True,http,2026-12-08
-curlship.com,curlship.com,directory,direct,https://curlship.com/,homepage,False,False,nofollow,False,True,http,2026-12-12
-goldseat.lol,goldseat.lol,directory,direct,https://www.goldseat.lol/,homepage,False,False,nofollow,False,True,http,2026-12-11
-navs.site,navs.site,directory,direct,https://navs.site/,homepage,False,False,nofollow,False,True,http,2026-11-20
-websitelaunches.com,Website Launches,directory,direct,https://websitelaunches.com,homepage,False,False,nofollow,False,True,http,2026-12-12
-comingup.io,comingup.io,launch,direct,https://comingup.io/,homepage,False,False,nofollow,False,True,http,2026-12-11
-webgora.com,webgora,directory,login,https://webgora.com,homepage,True,False,nofollow,False,True,http,2026-11-19
-awesomeindie.com,Awesome Indie,launch,login,https://awesomeindie.com,homepage,True,False,nofollow,False,True,http,2026-11-05
-rankinpublic.xyz,RankInPublic,launch,login,http://rankinpublic.xyz,homepage,True,False,nofollow,False,True,http,2026-11-20
-tinylaunch.com,TinyLaunch,launch,login,https://tinylaunch.com,homepage,True,False,nofollow,False,True,http,2026-11-19
-buildvoyage.com,BuildVoyage,directory,human,https://buildvoyage.com,homepage,False,True,nofollow,False,True,http,2026-12-13
-listyourtool.com,listyourtool.com,directory,human,https://listyourtool.com,homepage,False,True,nofollow,False,True,http,2026-11-19
+vibecodepicks.com,VibeCodePicks,directory,human,https://vibecodepicks.com/submit-ai-tool-free,direct_submit,False,False,nofollow,False,True,http,2026-12-14
+yfind.de,yfind.de,directory,direct,https://yfind.de/add-domain.php,direct_submit,False,False,nofollow,False,True,http,2026-12-18
+brofindai.com,brofindai.com,directory,login,https://brofindai.com/submit,direct_submit,True,False,nofollow,False,True,http,2026-12-08
+sota.cc,sota.cc,directory,login,https://sota.cc/submit/,direct_submit,True,False,nofollow,False,True,http,2026-12-11
+thehackstack.com,The Hack Stack,directory,login,https://thehackstack.com/add-product,direct_submit,True,False,dofollow+nofollow,False,True,http,2026-12-18
+aat.ee,aat.ee,launch,login,https://aat.ee/projects/submit,direct_submit,True,False,nofollow,False,True,http,2026-12-05
